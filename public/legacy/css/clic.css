@@ -1,0 +1,22 @@
+#master-navigation {
+  display: flex;
+  align-items: center;
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+
+}
+
+#master-search {
+  display: flex;
+  align-items: center;
+}
+
+#master-button-search {
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+#search-button-header {
+  text-align: center;
+}

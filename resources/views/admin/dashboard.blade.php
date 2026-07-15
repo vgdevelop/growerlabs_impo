@@ -1,0 +1,18 @@
+@extends('layouts.app')
+@section('title','Resumen operativo')
+@section('content')
+<div class="page-heading"><div><span class="eyebrow">CENTRO DE OPERACIONES · DEMO</span><h1>Resumen de la importadora ficticia</h1><p>Inventario, pedidos simulados, usuarios y consultas desde un único panel. No representa ventas reales.</p></div><div><a class="btn" href="{{ route('admin.orders.export') }}">Exportar CSV demo</a> <a class="btn" href="{{ route('admin.products.create') }}">Publicar producto</a></div></div>
+<section class="metric-grid">
+    <a class="metric" href="{{ route('admin.products.index') }}"><span>Productos</span><strong>{{ $metrics['products'] }}</strong><small>{{ $metrics['published'] }} publicados</small></a>
+    <a class="metric warning" href="{{ route('admin.products.index',['stock'=>'low']) }}"><span>Stock bajo</span><strong>{{ $metrics['low_stock'] }}</strong><small>{{ $metrics['out_of_stock'] }} agotados</small></a>
+    <a class="metric" href="{{ route('admin.orders.index') }}"><span>Pedidos activos</span><strong>{{ $metrics['pending_orders'] }}</strong><small>Pendientes de completar</small></a>
+    <a class="metric" href="{{ route('admin.customers.index') }}"><span>Usuarios</span><strong>{{ $metrics['customers'] }}</strong><small>Clientes registrados</small></a>
+    <a class="metric" href="{{ route('admin.providers.index') }}"><span>Proveedores</span><strong>{{ $metrics['providers'] }}</strong><small>Contactos activos</small></a>
+    <a class="metric warning" href="{{ route('admin.messages.index',['status'=>'new']) }}"><span>Consultas nuevas</span><strong>{{ $metrics['new_messages'] }}</strong><small>Requieren atención</small></a>
+</section>
+<div class="dashboard-columns">
+    <section class="card"><div class="section-heading"><h2>Pedidos recientes</h2><a href="{{ route('admin.orders.index') }}">Ver todos</a></div><div class="table-wrap"><table><thead><tr><th>Pedido</th><th>Cliente</th><th>Estado</th><th>Total</th></tr></thead><tbody>@forelse($recentOrders as $order)<tr><td><a href="{{ route('admin.orders.show',$order) }}"><strong>{{ $order->number }}</strong></a></td><td>{{ $order->customer_name }}</td><td><span class="status status-{{ $order->status }}">{{ $order->status_label }}</span></td><td>U$S {{ number_format($order->total,2,',','.') }}</td></tr>@empty<tr><td colspan="4">Todavía no hay pedidos.</td></tr>@endforelse</tbody></table></div></section>
+    <section class="card"><div class="section-heading"><h2>Atención de inventario</h2><a href="{{ route('admin.products.index',['stock'=>'low']) }}">Gestionar</a></div><div class="stock-list">@forelse($lowStockProducts as $product)<a href="{{ route('admin.products.edit',$product) }}"><span><strong>{{ $product->display_name }}</strong><small>{{ $product->sku ?: 'Sin SKU' }}</small></span><b class="{{ $product->stock===0?'danger-text':'' }}">{{ $product->stock }} u.</b></a>@empty<p>No hay productos con stock crítico.</p>@endforelse</div></section>
+</div>
+<section class="card" style="margin-top:1.5rem"><div class="section-heading"><h2>Actividad administrativa reciente</h2><small>Registro técnico de cambios realizados en la demo</small></div><div class="table-wrap"><table><thead><tr><th>Momento</th><th>Usuario</th><th>Acción</th><th>Resultado</th></tr></thead><tbody>@forelse($recentActivity as $activity)<tr><td>{{ $activity->created_at->format('d/m/Y H:i') }}</td><td>{{ $activity->user?->name ?? 'Usuario eliminado' }}</td><td><code>{{ $activity->action }}</code></td><td>{{ $activity->method }} · HTTP {{ $activity->status_code }}</td></tr>@empty<tr><td colspan="4">Todavía no hay cambios registrados.</td></tr>@endforelse</tbody></table></div></section>
+@endsection

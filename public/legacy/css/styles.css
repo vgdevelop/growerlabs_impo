@@ -1,0 +1,614 @@
+
+/* TEMP: estilos contenido */
+
+body {
+  background-size: cover;
+  background-repeat: no-repeat;
+  /*background-blend-mode: luminosity;*/
+  background-attachment: fixed;
+}
+
+/* TEMP: Barra de Navegación */
+
+#navigation {
+  background-size: 30px;
+  background-repeat: repeat;
+  border-radius: 0;
+  margin-bottom: 0px;
+	position: fixed;
+	z-index: 1000;
+}
+
+
+/* TEMP: Header */
+
+
+#reponsitive-cel {
+  border-radius: 20px;
+  display: none;
+  height: 50px;
+  background-color: #111;
+  text-align: center;
+}
+
+#reponsitive-button {
+  color: white;
+  font-size: 45px;
+}
+
+#header {
+  height: 100%;
+  opacity: 0.8;
+  margin-top: 50px;
+	}
+
+#nav-left {
+  opacity: 0.8;
+  margin-top: 20px;
+}
+
+#content-home {
+  padding-bottom: 10px;
+  margin-top: 20px;
+
+}
+
+#nav-right {
+  opacity: 0.8;
+  margin-top: 20px;
+}
+
+#footer {
+	margin-top: 20px;
+  height: 100%;
+}
+
+#footer-row {
+  text-align: center;
+  padding-bottom: 15px;
+}
+
+#footer-logo {
+  width: 30%;
+  margin-top: 20px;
+}
+
+.footer-details {
+  color: #777;
+  line-height: 10px;
+}
+
+.footer-social {
+  width: 30px;
+  margin-top: 10px;
+  margin-left: 5px;
+}
+
+.nav-li {
+  color: white;
+  margin-top: 12px;
+  }
+
+.nav-li a {
+  color: white;
+  font-size: 15px;
+  font-family: "Proxima Nova",-apple-system,"Helvetica Neue",Helvetica,Roboto,Arial,sans-serif;
+}
+
+.w-logo {
+  height: 30px;
+  margin-top: 9px;
+}
+
+.f-logo {
+  height: 30px;
+  margin-top: 9px;
+}
+
+.selectpicker {
+  margin-top: 15px;
+}
+.details {
+  padding: 10px;
+}
+
+.zonaclick-logo {
+  width: 100%;
+  margin-top: 0px;
+}
+
+.login-view {
+  text-align: center;
+  margin-top: 50px;
+  padding-bottom: 20px;
+}
+
+.loged-view {
+
+}
+
+/* Barra de Navegación Izquierda */
+
+.h4-nav-left {
+  color: white;
+}
+
+.category-list {
+  color: white;
+  }
+
+.navegacion-izquierda {
+  background-color: #111;
+  border: 3px solid #333;
+  padding: 10px;
+}
+
+.navegacion-derecha {
+  background-color: #111;
+  border: 3px solid #333;
+  padding: 10px;
+}
+
+.navegacion-derecha-desc {
+  background-color: #111;
+  border: 3px solid #333;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.brands-left:hover {
+  border: 1px solid blue;
+}
+
+/* Contenido Central */
+
+.imagen {
+  margin-top: 10px;
+  width: 100%;
+  height: 100px;
+}
+
+.imagen-grande {
+  width: 100%;
+  padding: 10px;
+}
+
+.asd {
+  margin-top: 20px;
+  border-style: outset;
+  border-width: 3px;
+  border-color: #222;
+  padding-bottom: 10px;
+}
+
+.article:hover {
+  background-color: #111;
+  opacity: 0.9;
+}
+
+.article {
+  margin-top: 10px;
+  padding-bottom: 10px;
+}
+
+.product-article {
+  margin-top: 10px;
+  padding-bottom: 10px;
+  opacity: 0.9;
+  background-color: #111;
+}
+
+.content-article {
+  padding: 20px;
+  margin-top: 10px;
+  line-height: 15px;
+}
+
+
+.article-name {
+  color: white;
+
+}
+
+.article-price {
+  color: green;
+
+}
+
+.content-details {
+  text-align: right;
+  padding: 20px;
+}
+
+.content-details-home {
+  text-align: center;
+  padding: 20px;
+}
+
+.content-home-title {
+  border-radius: 5px;
+  background-color: black;
+  color: white;
+  text-align: center;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+.carousel-caption p {
+  margin-top: 20px;
+  font-size: 1.2em;
+}
+
+
+/* seccion derecha */
+
+.imagen-lateral {
+  width: 100%;
+}
+
+.home-image {
+  width: 50%;
+}
+
+.home-img-col {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.home-img-description {
+  color: white;
+  margin-top: 50px;
+}
+
+#develop {
+  height: 100%;
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding-top: 7px;
+  font-size: 13px;
+  font-family: monospace;
+  line-height: 5px;
+}
+
+/* Lista de Productos Nuevos */
+
+.new-products {
+  text-align: center;
+  margin-top: 10px;
+  height: 100%;
+}
+
+.new-products:hover {
+  background-color: #0a0a0a;
+  opacity: 0.9;
+}
+
+.new-products-image {
+  width: 100%;
+  height: 100px;
+  padding-top: 10px;
+  }
+
+.new-products-image-shop {
+    width: 100%;
+    height: 150px;
+    padding-top: 10px;
+    }
+
+.details-btn:hover {
+  background-color: #ef9839;
+  border-left: 1px solid #d18b40;
+  border-bottom: 1px solid #d18b40;
+}
+
+.details-btn {
+  background-color: #e27602;
+}
+
+/* TEMP: CONTACTO */
+
+.contact-label {
+  color:white;
+}
+
+.contact-content {
+  margin-top: 20px;
+  height: 100%;
+  background-color: #222;
+  opacity: 0.9;
+  border-style: outset;
+  border-width: 3px;
+  border-color: #a0a0a0;
+  padding-bottom: 20px;
+  }
+
+  .contact-title {
+    color: white;
+  }
+
+  .contact-details {
+    color: #999;
+  }
+
+  .contact-p {
+    color: white;
+  }
+
+.contact-input {
+  width: 70%;
+}
+
+.contact-div {
+  margin-top: 10px;
+}
+
+.slide-link {
+  color:white
+}
+
+.option-buttons-shop {
+  text-align: center;
+}
+
+.zonaclick-logo-cel {
+  width: 100%;
+  margin-top: 0px;
+  display: none;
+}
+
+/* TEMP: MEDIA REPONSITIVE DISPLAYS */
+@media only screen and (max-width: 770px) {
+
+    #header_search {
+      padding-top: -1.8em;
+    }
+
+    #reponsitive-cel {
+      display: block;
+    }
+
+    #reponsitive-cel:hover {
+      background-color: #555;
+    }
+
+    #navigation {
+      margin-top: -50px;
+    }
+    #header {
+      padding-top: 70px;
+    }
+
+    #nav-left {
+      display: none;
+      margin-top: 20px;
+    }
+
+    #brands {
+      display: none;
+    }
+
+    #slogan-header {
+      display: none;
+    }
+
+    #logo-header {
+      margin-top: -35px;
+    }
+
+    .login-view {
+      margin-top: 15px;
+    }
+
+    #details-header {
+      display: none;
+    }
+
+    .new-products {
+
+    }
+
+    .new-products-image {
+      height: 300px;
+
+    }
+
+    #develop {
+      line-height: 15px;
+    }
+
+    #social-navigation {
+      display: none;
+    }
+
+    #footer-logo {
+      width: 90%;
+    }
+
+    .new-products-image-shop {
+      height: 300px;
+    }
+
+    .option-buttons-shop {
+      text-align: center;
+    }
+
+    .nav-li a {
+      font-size: 0.9em;
+    }
+
+}
+
+
+@media only screen and (max-width: 720px) {
+
+
+
+    #reponsitive-cel {
+      display: block;
+    }
+
+    #reponsitive-cel:hover {
+      background-color: #555;
+    }
+
+    #navigation {
+      margin-top: -50px;
+    }
+    #header {
+      padding-top: 70px;
+    }
+
+    #nav-left {
+      display: none;
+      margin-top: 20px;
+    }
+
+    #brands {
+      display: none;
+    }
+
+    #slogan-header {
+      display: none;
+    }
+
+    #logo-header {
+      margin-top: -35px;
+    }
+
+    .login-view {
+      margin-top: 15px;
+    }
+
+    #details-header {
+      display: none;
+    }
+
+    .new-products {
+
+    }
+
+    .new-products-image {
+      height: 300px;
+
+    }
+
+    #develop {
+      line-height: 15px;
+    }
+
+    #social-navigation {
+      display: none;
+    }
+
+    #footer-logo {
+      width: 90%;
+    }
+
+    .new-products-image-shop {
+      height: 300px;
+    }
+
+    .option-buttons-shop {
+      text-align: center;
+    }
+
+    .nav-li a {
+      font-size: 0.9em;
+    }
+
+}
+
+
+
+@media only screen and (max-width: 540px) {
+    #navigation {
+      margin-top: -50px;
+    }
+    #header {
+      padding-top: 100px;
+    }
+
+    #nav-left {
+      margin-top: 20px;
+    }
+
+    #brands {
+      display: none;
+    }
+
+    #slogan-header {
+      display: none;
+    }
+
+    #logo-header {
+      margin-top: -35px;
+    }
+
+    .login-view {
+      margin-top: 15px;
+    }
+
+    #details-header {
+      display: none;
+    }
+
+    .new-products {
+
+    }
+
+    .new-products-image {
+      height: 200px;
+
+    }
+
+    #develop {
+      line-height: 10px;
+      font-size: 0.55em;
+    }
+
+    #social-navigation {
+      display: none;
+    }
+
+    .article {
+      padding: 0;
+    }
+
+}
+
+@media only screen and (min-width: 720px) {
+  .content-details-home a {
+    padding: 4px;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .content-details-home a {
+    padding: 4px;
+  }
+
+}
+
+
+
+/* TEMP: MENU CELULAR PARPADEANTE */
+
+#reponsitive-cel {
+
+  animation-name: parpadeo;
+  animation-duration: 5s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+
+  -webkit-animation-name:parpadeo;
+  -webkit-animation-duration: 5s;
+  -webkit-animation-timing-function: linear;
+  -webkit-animation-iteration-count: infinite;
+}
+
+@keyframes parpadeo {
+  100% { background-color: #111; }
+   50% { background-color: #333; }
+  100% { background-color: #111; }
+}

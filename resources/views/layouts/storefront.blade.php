@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="csrf-token" content="{{ csrf_token() }}"><meta name="theme-color" content="#0b2340"><title>@yield('title','VG Import · Tecnología e importación')</title><link rel="stylesheet" href="{{ asset('css/storefront.css') }}"><link rel="stylesheet" href="{{ asset('css/catalog-enhancements.css') }}"><link rel="stylesheet" href="{{ asset('css/commerce.css') }}"><link rel="stylesheet" href="{{ asset('css/ui-fixes.css') }}"></head>
+<body><header class="top"><div class="shell userbar"><span>Importación y tecnología · Uruguay</span><div>
+@auth
+<a href="{{ route('cart.index') }}">Carrito ({{ auth()->user()->cartItems()->sum('quantity') }})</a><a href="{{ route('orders.index') }}">Mis pedidos</a>
+@if(auth()->user()->is_admin)<a href="{{ route('admin.dashboard') }}">Administración</a>@endif
+<form method="post" action="{{ route('logout') }}">@csrf<button>Salir</button></form>
+@else
+<a href="{{ route('login') }}">Ingreso</a><a href="{{ route('register') }}">Registro demo</a>
+@endauth
+</div></div></header>
+<section class="mast shell"><a class="vg-brand" href="{{ route('catalog.index') }}" aria-label="VG Import, inicio"><span class="vg-monogram">VG</span><span class="vg-wordmark"><strong>IMPORT</strong><small>Tecnología · Componentes · Soluciones</small></span></a><form action="{{ route('catalog.index') }}"><input name="q" value="{{ request('q') }}" placeholder="Buscar producto, marca o SKU"><button>Buscar</button></form></section>
+<nav class="mainnav"><div class="shell"><a href="{{ route('catalog.index') }}">Inicio</a><a href="{{ route('catalog.index',['view'=>'shop']) }}">Catálogo</a><details class="category-menu"><summary>Categorías</summary><div class="category-dropdown">@foreach($navigationCategories as $category)<div><a href="{{ route('catalog.index',['category'=>$category->slug]) }}"><strong>{{ $category->name }}</strong></a>@foreach($category->subcategories->take(6) as $subcategory)<a href="{{ route('catalog.index',['category'=>$category->slug,'subcategory'=>$subcategory->slug]) }}">{{ $subcategory->name }}</a>@endforeach</div>@endforeach</div></details><a href="{{ route('pages.about') }}">Nosotros</a><a href="{{ route('pages.contact') }}">Contacto</a>
+@auth
+<a href="{{ route('cart.index') }}">Carrito</a>@if(auth()->user()->is_admin)<a class="adminlink" href="{{ route('admin.orders.index') }}">Gestionar pedidos</a>@endif
+@endauth
+</div></nav>
+<aside class="demo-banner" role="note"><div class="shell"><strong>VG IMPORT · LAB</strong><span>Experiencia de e-commerce creada como demostración técnica. Catálogo y operaciones 100 % ficticios; no se realizan ventas.</span><a href="{{ route('register') }}">Explorar el panel</a></div></aside>
+@if(session('success'))<div class="shell alert">{{ session('success') }}</div>@endif
+<main>@yield('content')</main><footer class="site-footer"><div class="shell foot footer-grid"><div class="footer-brand"><a class="vg-brand vg-brand-footer" href="{{ route('catalog.index') }}"><span class="vg-monogram">VG</span><span class="vg-wordmark"><strong>IMPORT</strong><small>Digital Commerce Lab</small></span></a><p>Demostración técnica de una importadora digital. No se comercializan los artículos publicados.</p></div><div><strong>Explorar la demo</strong><a href="{{ route('catalog.index',['view'=>'shop']) }}">Catálogo ficticio</a><a href="{{ route('pages.shipping') }}">Envíos simulados</a><a href="{{ route('pages.returns') }}">Devoluciones</a></div><div><strong>Proyecto</strong><a href="{{ route('pages.about') }}">Sobre la demostración</a><a href="{{ route('pages.contact') }}">Contacto profesional</a><a href="{{ route('pages.privacy') }}">Privacidad</a></div><div><strong>Portfolio técnico</strong><p>Laravel · PostgreSQL · Redis · Docker</p><p>Todos los registros, pedidos y productos son datos de demostración.</p></div></div><div class="shell footer-bottom">© {{ date('Y') }} VG Import · Proyecto demostrativo para portafolio · Sin ventas reales</div></footer><script src="{{ asset('js/demo-modal.js') }}" defer></script></body></html>

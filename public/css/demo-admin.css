@@ -1,0 +1,9 @@
+.demo-register-note {
+    margin: 16px 0 22px;
+    padding: 15px 17px;
+    border-left: 4px solid #d79a00;
+    border-radius: 0 9px 9px 0;
+    background: #fff8df;
+    color: #654b08;
+    line-height: 1.55;
+}

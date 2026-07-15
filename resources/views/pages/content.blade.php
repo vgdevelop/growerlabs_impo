@@ -1,0 +1,1 @@
+@extends('layouts.storefront') @section('title',$title) @section('content')<section class="section shell"><article class="commerce-panel legal-content"><h1>{{ $title }}</h1><div>{!! nl2br(e($content)) !!}</div></article></section>@endsection

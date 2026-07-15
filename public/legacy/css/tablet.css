@@ -1,0 +1,192 @@
+#navigation-menu {
+  text-align: center;
+  background-color: #222;
+  color: white;
+}
+
+#navigation-menu:hover {
+  cursor: pointer;
+}
+
+#menu {
+  background-color: #232323;
+}
+
+.tablet-buttons {
+  font-size: 2em;
+  margin-top: 15px;
+}
+
+
+.tablet-menu-buttons {
+	-moz-box-shadow:inset 0px 1px 0px 0px #54a3f7;
+	-webkit-box-shadow:inset 0px 1px 0px 0px #54a3f7;
+	box-shadow:inset 0px 1px 0px 0px #54a3f7;
+	background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #007dc1), color-stop(1, #0061a7));
+	background:-moz-linear-gradient(top, #007dc1 5%, #0061a7 100%);
+	background:-webkit-linear-gradient(top, #007dc1 5%, #0061a7 100%);
+	background:-o-linear-gradient(top, #007dc1 5%, #0061a7 100%);
+	background:-ms-linear-gradient(top, #007dc1 5%, #0061a7 100%);
+	background:linear-gradient(to bottom, #007dc1 5%, #0061a7 100%);
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#007dc1', endColorstr='#0061a7',GradientType=0);
+	background-color:#007dc1;
+	-moz-border-radius:3px;
+	-webkit-border-radius:3px;
+	border-radius:3px;
+	border:1px solid #124d77;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:10px;
+	padding:6px 24px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #154682;
+}
+.tablet-menu-buttons:hover {
+	background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #0061a7), color-stop(1, #007dc1));
+	background:-moz-linear-gradient(top, #0061a7 5%, #007dc1 100%);
+	background:-webkit-linear-gradient(top, #0061a7 5%, #007dc1 100%);
+	background:-o-linear-gradient(top, #0061a7 5%, #007dc1 100%);
+	background:-ms-linear-gradient(top, #0061a7 5%, #007dc1 100%);
+	background:linear-gradient(to bottom, #0061a7 5%, #007dc1 100%);
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#0061a7', endColorstr='#007dc1',GradientType=0);
+	background-color:#0061a7;
+}
+.tablet-menu-buttons:active {
+	position:relative;
+	top:1px;
+}
+
+/* Menu Sub*/
+
+.tablet-menu-buttons-sub {
+  -moz-box-shadow:inset 0px 1px 0px 0px #cf866c;
+	-webkit-box-shadow:inset 0px 1px 0px 0px #cf866c;
+	box-shadow:inset 0px 1px 0px 0px #cf866c;
+	background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #d0451b), color-stop(1, #bc3315));
+	background:-moz-linear-gradient(top, #d0451b 5%, #bc3315 100%);
+	background:-webkit-linear-gradient(top, #d0451b 5%, #bc3315 100%);
+	background:-o-linear-gradient(top, #d0451b 5%, #bc3315 100%);
+	background:-ms-linear-gradient(top, #d0451b 5%, #bc3315 100%);
+	background:linear-gradient(to bottom, #d0451b 5%, #bc3315 100%);
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#d0451b', endColorstr='#bc3315',GradientType=0);
+	background-color:#d0451b;
+	-moz-border-radius:3px;
+	-webkit-border-radius:3px;
+	border-radius:3px;
+	border:1px solid #942911;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:13px;
+	padding:6px 24px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #854629;
+}
+.tablet-menu-buttons-sub:hover {
+  background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #bc3315), color-stop(1, #d0451b));
+	background:-moz-linear-gradient(top, #bc3315 5%, #d0451b 100%);
+	background:-webkit-linear-gradient(top, #bc3315 5%, #d0451b 100%);
+	background:-o-linear-gradient(top, #bc3315 5%, #d0451b 100%);
+	background:-ms-linear-gradient(top, #bc3315 5%, #d0451b 100%);
+	background:linear-gradient(to bottom, #bc3315 5%, #d0451b 100%);
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#bc3315', endColorstr='#d0451b',GradientType=0);
+	background-color:#bc3315;
+}
+.tablet-menu-buttons-sub:active {
+	position:relative;
+	top:1px;
+}
+
+
+/* TEMP: MENU DESPLEGABLE */
+
+body {
+          font-family: "Lato", sans-serif;
+      }
+
+      /* Fixed sidenav, full height */
+      .sidenav {
+          height: 100%;
+          width: 100%;
+          z-index: 1;
+          top: 0;
+          left: 0;
+          background-color: #111;
+          overflow-x: hidden;
+          padding-top: 20px;
+      }
+
+      /* Style the sidenav links and the dropdown button */
+      .sidenav a, .dropdown-btn {
+          padding: 6px 8px 6px 16px;
+          text-decoration: none;
+          font-size: 15px;
+          color: #818181;
+          display: block;
+          border: none;
+          background: none;
+          width: 100%;
+          text-align: left;
+          cursor: pointer;
+          outline: none;
+      }
+
+      /* On mouse-over */
+      .sidenav a:hover, .dropdown-btn:hover {
+          color: #f1f1f1;
+      }
+
+      /* Main content */
+      .main {
+          margin-left: 200px; /* Same as the width of the sidenav */
+          font-size: 15px; /* Increased text to enable scrolling */
+          padding: 0px 10px;
+      }
+
+      /* Add an active class to the active dropdown button */
+      .active {
+          color: white;
+      }
+
+      /* Dropdown container (hidden by default). Optional: add a lighter background color and some left padding to change the design of the dropdown content */
+      .dropdown-container {
+          display: none;
+          background-color: #262626;
+          padding-left: 8px;
+      }
+
+      #carousel-slides {
+        height: 800px;
+      }
+
+      .slide-product-image {
+        width: 100%;
+      }
+
+      .separator {
+        width: 100%;
+        height: 40px;
+
+        -moz-box-shadow:inset 0px 1px 0px 0px #54a3f7;
+      	-webkit-box-shadow:inset 0px 1px 0px 0px #54a3f7;
+      	box-shadow:inset 0px 1px 0px 0px #54a3f7;
+      	background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #007dc1), color-stop(1, #08314f));
+      	background:-moz-linear-gradient(top, #007dc1 5%, #08314f 100%);
+      	background:-webkit-linear-gradient(top, #007dc1 5%, #08314f 100%);
+      	background:-o-linear-gradient(top, #007dc1 5%, #08314f 100%);
+      	background:-ms-linear-gradient(top, #007dc1 5%, #08314f 100%);
+      	background:linear-gradient(to bottom, #007dc1 5%, #08314f 100%);
+      	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#007dc1', endColorstr='#08314f',GradientType=0);
+      	background-color:#007dc1;
+      	border:1px solid #124d77;
+      	display:inline-block;
+      	color:#ffffff;
+      	font-family:Arial;
+      	font-size:13px;
+      	padding:6px 24px;
+      	text-decoration:none;
+      	text-shadow:0px 1px 0px #154682;
+      }
